@@ -58,8 +58,6 @@ final class Portfolio1 {
     @Getter
     private final List<String> holdings;
 
-    List<String> mylist = new ArrayList<>();
-
     Portfolio1(String owner, List<String> holdings) {
         this.owner = owner;
 
